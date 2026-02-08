@@ -18,8 +18,8 @@ Syntax:
 after(()=>{//runs once after all tests});
  */
 
-describe('mocha hooks',()=>{90008990gfdgfdhd
-    before('runs once before all tests',function(){
+describe('mocha hooks',()=>{
+    before('runs once before all tests done',function(){
         console.log('runs once before all tests');
     });
     beforeEach('runs before ecah test',function(){
